@@ -1,0 +1,18 @@
+{
+  "name": "salesforce-mcp-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/sf-core",
+    "packages/mcp-server"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0",
+    "vitest": "^2.1.0"
+  }
+}
